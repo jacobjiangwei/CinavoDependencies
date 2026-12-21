@@ -59,9 +59,9 @@ for platform in macosx iphoneos iphonesimulator appletvos appletvsimulator xros 
   sdk="$(xcrun --sdk "$platform" --show-sdk-path)"
   compiler="$(xcrun --sdk "$platform" --find clang)"
   case "$platform" in
-    macosx) minimum="-mmacosx-version-min=26.0" ;;
-    iphoneos) minimum="-mios-version-min=26.0" ;;
-    iphonesimulator) minimum="-mios-simulator-version-min=26.0" ;;
+    macosx) minimum="-mmacosx-version-min=15.0" ;;
+    iphoneos) minimum="-mios-version-min=18.0" ;;
+    iphonesimulator) minimum="-mios-simulator-version-min=18.0" ;;
     appletvos) minimum="-mtvos-version-min=26.0" ;;
     appletvsimulator) minimum="-mtvos-simulator-version-min=26.0" ;;
     xros) minimum="-target arm64-apple-xros26.0" ;;

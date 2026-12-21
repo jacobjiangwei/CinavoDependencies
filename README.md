@@ -9,8 +9,8 @@ that points to the verified runtime mirror. No downloaded binary enters Git.
 `dependencies.json` pins FFmpeg 7.1.3 and its official source SHA-256.
 `scripts/build_ffmpeg.sh` builds five static libraries for each of seven arm64
 SDK variants: macOS plus iOS, tvOS and visionOS devices/simulators. The libraries
-are avformat, avcodec, avutil, swresample and swscale. Minimum versions are 26.0
-on all four platforms. CLI programs, GPL components,
+are avformat, avcodec, avutil, swresample and swscale. Minimum versions are
+macOS 15.0, iOS 18.0, and 26.0 on tvOS and visionOS. CLI programs, GPL components,
 nonfree components and automatically detected external libraries are disabled.
 
 ```sh
